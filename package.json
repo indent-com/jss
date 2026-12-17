@@ -54,9 +54,9 @@
     "playwright": "1.59.1",
     "text-encoding": "0.7.0",
     "typescript": "5.9.3",
-    "vite": "8.3.0",
+    "vite": "8.4.2",
     "web-streams-polyfill": "4.3.0",
     "whatwg-url": "17.1.1",
-    "ws": "8.18.3"
+    "ws": "8.23.2"
   }
 }
