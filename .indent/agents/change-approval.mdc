@@ -99,7 +99,8 @@ Apply these in order and stop at the first that applies.
      or access to host APIs.
    - `vendor/quickjs` updates, engine build flag changes, and changes to the Emscripten toolchain
      that compiles the engine: the `http:emscripten` entry and the `EM_*` variables in
-     `mise.toml`, and `scripts/emscripten-config.py`.
+     `mise.toml`, the `http:emscripten` URLs and checksums in `mise.lock`, and
+     `scripts/emscripten-config.py`.
    - Breaking changes to the public API in `src/node.ts`, `src/browser.ts` or the `exports` map in
      `package.json`.
    - Publishing: `bin/publish`, the `publish` job, the `release` environment, npm provenance, the
