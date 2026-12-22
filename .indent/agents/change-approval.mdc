@@ -88,6 +88,9 @@ Apply these in order and stop at the first that applies.
    that `dispose()` no longer frees; a focused test (`.only`). List each in `defects` with the
    evidence. Style, naming and nits are not defects.
 3. `abstain`: the change needs a person's judgment. List each in `needs_person`:
+   - Approval agents: adding, editing, removing or retriggering an `action: approval` definition
+     under `.indent/agents/`, which changes how approval works. Edits to comment-only agents are
+     fine.
    - Any change to how values, handles, host functions, errors or modules cross the boundary, or
      to worker isolation, beyond a fix you can prove with a test in the PR that it only tightens.
    - Raising or removing a limit or default (memory, stack, timeout, copy size, host function
