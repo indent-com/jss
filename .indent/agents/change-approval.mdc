@@ -97,7 +97,9 @@ Apply these in order and stop at the first that applies.
      count), or a new way to run guest code without one.
    - New capabilities for guest code: globals, `Intl` or other built-ins, module loading, timers,
      or access to host APIs.
-   - `vendor/quickjs` updates and engine build flag changes.
+   - `vendor/quickjs` updates, engine build flag changes, and changes to the Emscripten toolchain
+     that compiles the engine: the `http:emscripten` entry and the `EM_*` variables in
+     `mise.toml`, and `scripts/emscripten-config.py`.
    - Breaking changes to the public API in `src/node.ts`, `src/browser.ts` or the `exports` map in
      `package.json`.
    - Publishing: `bin/publish`, the `publish` job, the `release` environment, npm provenance, the
@@ -107,7 +109,7 @@ Apply these in order and stop at the first that applies.
      allowed install script.
    - A change larger than you can verify in full, or a description that does not match the diff.
 4. `approve`: everything else. Typical approvals: patch and minor dev dependency bumps and
-   security fixes in `package-lock.json`, toolchain bumps in `mise.toml`, CI fixes, tests,
+   security fixes in `package-lock.json`, node and jq bumps in `mise.toml`, CI fixes, tests,
    benchmarks, examples, docs, a version bump for a release, and tightening fixes or small
    library changes outside the boundary whose behavior you checked against the code and tests.
 
